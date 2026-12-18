@@ -1,1 +1,62 @@
 
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RoadSaathi</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f5f9;color:#172033}
+header{background:#123b63;color:white;text-align:center;padding:25px}
+header h1{margin:0;font-size:32px}
+.container{max-width:500px;margin:25px auto;padding:15px}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
+.service{background:white;padding:20px;text-align:center;border-radius:12px;font-size:18px;font-weight:bold}
+.card{background:white;padding:22px;border-radius:15px;box-shadow:0 3px 15px #0001}
+input,select,textarea,button{width:100%;padding:14px;margin:8px 0;border:1px solid #ccc;border-radius:8px;font-size:16px}
+button{background:#f59e0b;color:#172033;font-weight:bold;border:0}
+footer{text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>🚗 RoadSaathi</h1>
+<p>आपकी सड़क का सच्चा साथी</p>
+<p>Ambikapur, Surguja, Chhattisgarh</p>
+</header>
+<div class="container">
+<div class="services">
+<div class="service">🏍️ Bike</div>
+<div class="service">🚗 Car</div>
+<div class="service">🚚 Truck</div>
+<div class="service">🚌 Bus</div>
+</div>
+<div class="card">
+<h2>मैकेनिक बुक करें</h2>
+<form onsubmit="booking(event)">
+<input id="name" placeholder="आपका नाम" required>
+<input id="phone" type="tel" placeholder="मोबाइल नंबर" pattern="[0-9]{10}" required>
+<select id="vehicle" required>
+<option value="">गाड़ी चुनें</option>
+<option>Bike / Scooter</option>
+<option>Car</option>
+<option>Truck</option>
+<option>Bus</option>
+</select>
+<input id="location" placeholder="आपकी लोकेशन" required>
+<textarea id="problem" placeholder="गाड़ी की समस्या बताएं" required></textarea>
+<button type="submit">मैकेनिक बुक करें</button>
+</form>
+</div>
+</div>
+<footer>RoadSaathi © 2026</footer>
+<script>
+function booking(e){
+e.preventDefault();
+alert("धन्यवाद! यह अभी डेमो बुकिंग है। असली बुकिंग सेवा अभी शुरू नहीं हुई है।");
+}
+</script>
+</body>
+</html>
+
